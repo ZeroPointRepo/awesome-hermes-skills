@@ -709,6 +709,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 - [hermes-plugin-guard](https://github.com/mauricemohr88-debug/hermes-plugin-guard) by [mauricemohr88-debug](https://github.com/mauricemohr88-debug) — Static, no-execution security checks over Hermes plugins before you install them. **[beta]**
 - [hermes-telemetry](https://github.com/nujovich/hermes-telemetry) by [nujovich](https://github.com/nujovich) — Budget enforcement plus observability. Stops runaway spend before it happens rather than reporting it after. **[beta]**
 - [planning-with-files](https://github.com/OthmanAdi/planning-with-files) by [OthmanAdi](https://github.com/OthmanAdi) — Crash-proof file-based planning for long-running agent tasks, with session recovery after a context clear. **[production]**
+- [Poptin - Email Marketing & Pop Ups](https://github.com/Poptin-LTD/Poptin-MCP/tree/fcf9aa06f72c7c4b3288387803e53c6f32580925/plugins/hermes) by [Poptin](https://github.com/Poptin-LTD) — Drafts email campaigns, builds audience segments, and compares popup and form performance through Poptin’s hosted OAuth MCP; requires native OAuth setup. **[beta]**
 - [signetai](https://github.com/Signet-AI/signetai) by [Signet-AI](https://github.com/Signet-AI) — Syncs memories, shared identity files (`AGENTS.md`, `CLAUDE.md`), transcripts and secrets between agents and machines. **[beta]**
 
 ---
