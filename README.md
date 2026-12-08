@@ -713,6 +713,8 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 
 ---
 
+- [deepseek-whale](https://github.com/bmtrnavsky/deepseek-whale) by [bmtrnavsky](https://github.com/bmtrnavsky) — Desktop titlebar whale that shows whether DeepSeek API is in peak or off-peak pricing, with a countdown to the next rate switch. **[experimental]**
+
 ## 🧠 Agent Profiles
 
 > Installable Hermes **profiles** — a persona, memory and curated skill/plugin bundle that reconfigures the whole agent for one role. Install with `hermes profile install <repo-url>`.
