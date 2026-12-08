@@ -627,6 +627,8 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 - [hermes-plugins](https://github.com/42-evey/hermes-plugins) by [42-evey](https://github.com/42-evey) — Goal management, inter-agent bridge, model selection, cost control. Four plugins covering common operational needs. **[beta]**
 - [onequery-cli](https://github.com/wordbricks/skills/tree/main/skills/onequery-cli) by [Wordbricks](https://github.com/wordbricks) — CLI skill for safe, auditable queries for agents against approved data sources. **[beta]**
 
+- [spec-driven-data-analysis](https://github.com/bmtrnavsky/spec-driven-data-analysis) by [bmtrnavsky](https://github.com/bmtrnavsky) — Spec-first data analysis plugin that fingerprints and locks the question and method before any data is opened, then has a memoryless reviewer check the result. **[beta]**
+
 ### 🎨 Creative & Media Generation
 
 - [anti-ui-slop](https://github.com/uizze/uizze) by [UIZZE](https://github.com/uizze) — MIT skill for design contracts, required UI states and hard finish gates on agent-generated UI. Works without an account; live reference search, validation and audits need the paid [UIZZE](https://uizze.com) MCP. **[beta]**
