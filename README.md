@@ -532,6 +532,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 
 - [hermes-spotify-skill](https://github.com/Alexeyisme/hermes-spotify-skill) by [Alexeyisme](https://github.com/Alexeyisme) — Spotify control for headless Linux and Raspberry Pi. The only Linux-native Spotify skill in the ecosystem. **[beta]**
 - [youtube-skills](https://github.com/ZeroPointRepo/youtube-skills) by [therohitdas](https://github.com/therohitdas) — Transcripts, search, channels, playlists. Cross-agent: Hermes, Claude, OpenClaw and other agent runtimes. Powered by [TranscriptAPI](https://transcriptapi.com). **[production]**
+- [mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills) by [mintdotgg](https://github.com/mintdotgg) — Cross-agent `SKILL.md` skills for Three.js/WebGL 3D scene authoring, GLB/glTF asset pipelines, and visual QA, paired with 8,573+ free CC0 3D models and Mint's remote MCP server (`https://mcp.mint.gg/mcp`). **[production]**
 
 ### 🔍 Search & Research
 
