@@ -710,6 +710,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 - [hermes-telemetry](https://github.com/nujovich/hermes-telemetry) by [nujovich](https://github.com/nujovich) — Budget enforcement plus observability. Stops runaway spend before it happens rather than reporting it after. **[beta]**
 - [planning-with-files](https://github.com/OthmanAdi/planning-with-files) by [OthmanAdi](https://github.com/OthmanAdi) — Crash-proof file-based planning for long-running agent tasks, with session recovery after a context clear. **[production]**
 - [signetai](https://github.com/Signet-AI/signetai) by [Signet-AI](https://github.com/Signet-AI) — Syncs memories, shared identity files (`AGENTS.md`, `CLAUDE.md`), transcripts and secrets between agents and machines. **[beta]**
+- [vaultwarden-secret-source](https://github.com/cdalvaro/hermes-vaultwarden-secret-source) by [cdalvaro](https://github.com/cdalvaro) — Read-only secret source that loads Hermes credentials from a self-hosted Vaultwarden vault through the official Bitwarden CLI, so tokens never land in `.env`. **[production]**
 
 ---
 
