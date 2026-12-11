@@ -544,6 +544,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 ### 📈 Marketing & Growth
 
 - [hermes-startup](https://github.com/33hodl/hermes-startup) by [33hodl](https://github.com/33hodl) — Walks a personal profile into a ranked idea shortlist and a tool plan for a first paying customer. No income claims. **[beta]**
+- [Lead Scorer editorial calendar](https://github.com/nymphar-ai/lead-scorer-plugin/tree/main/plugins/lead-scorer-outreach/skills/editorial-calendar) by [NYMPHAR.AI](https://github.com/nymphar-ai) — Plans a LinkedIn calendar in the connected Lead Scorer workspace and schedules posts after the user approves the copy, visual and publication time. **[beta]**
 - [notfair-plugin](https://github.com/nowork-studio/notfair-plugin) by [NoWork Studio](https://github.com/nowork-studio) — 40+ host-agnostic skills for SEO, GEO, Google Ads and Meta Ads, with approval-gated MCP actions on connected accounts. **[beta]**
 
 ### 💻 Dev & Skill Authoring
