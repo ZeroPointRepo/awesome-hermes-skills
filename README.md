@@ -605,6 +605,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 
 - [hermes-cloudflare](https://github.com/raulvidis/hermes-cloudflare) by [raulvidis](https://github.com/raulvidis) — Cloudflare browser rendering plugin. Headless browsing through Cloudflare's infrastructure. **[experimental]**
 - [hermes-plugin-chrome-profiles](https://github.com/anpicasso/hermes-plugin-chrome-profiles) by [anpicasso](https://github.com/anpicasso) — Switch browser tools between Chrome profiles via CDP. Multi-account testing. **[experimental]**
+- [matcha-agent](https://github.com/Powerss1/matcha-agent-skill) by [Powerss1](https://github.com/Powerss1) - Drives your visible Matcha Search browser window over a loopback bridge; sensitive steps wait for in-browser approval. **[beta]**
 - [vessel-browser](https://github.com/unmodeled-tyler/vessel-browser) by [unmodeled-tyler](https://github.com/unmodeled-tyler) — AI-native Linux browser with MCP control and autonomous browsing. Built for agent use, not a headless wrapper. **[experimental]**
 
 ### ✉️ Communication & Social
