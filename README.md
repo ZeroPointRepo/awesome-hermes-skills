@@ -598,6 +598,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 - [skillsdotnet](https://github.com/PederHP/skillsdotnet) by [PederHP](https://github.com/PederHP) — C# implementation of agentskills.io with MCP integration. **[beta]**
 - [context-drift](https://github.com/conorbronsdon/context-drift) by [Conor Bronsdon](https://github.com/conorbronsdon) — Audits repeated facts in documentation against a declared source of truth and reports stale copies. **[production]**
 - [super-hermes](https://github.com/Cranot/super-hermes) by [Cranot](https://github.com/Cranot) — Teaches Hermes to write its own analytical prompts. Meta-reasoning before execution. **[experimental]**
+- [TidyGlyph](https://github.com/thanhduy1706/tidyglyph) by [thanhduy1706](https://github.com/thanhduy1706) — Audits existing web interfaces for layout and typography issues and guides targeted fixes without changing copy or interactions. **[beta]**
 - [windows-terminal-hygiene](https://github.com/vollegrewar/windows-terminal-hygiene) by [vollegrewar](https://github.com/vollegrewar) — Pre-flight checklist that keeps agent terminal commands from hanging on Windows: timeouts, non-interactive flags, pty, encoding, and a 3-minute recovery flow. **[beta]**
 - [wondelai/skills](https://github.com/wondelai/skills) by [wondelai](https://github.com/wondelai) — Cross-platform agent skills for Claude Code and agentskills.io platforms. 2.1k★. **[production]**
 
