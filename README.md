@@ -531,6 +531,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 ### 📺 Media & Transcripts
 
 - [hermes-spotify-skill](https://github.com/Alexeyisme/hermes-spotify-skill) by [Alexeyisme](https://github.com/Alexeyisme) — Spotify control for headless Linux and Raspberry Pi. The only Linux-native Spotify skill in the ecosystem. **[beta]**
+- [tellscreen](https://github.com/FlicLabs/tellscreen-mcp/tree/main/skills/tellscreen) by [FlicLabs](https://github.com/FlicLabs) — Turns screen recordings and video links into numbered change lists with the words said, on-screen locations and a timestamped screenshot per item, so the agent can act on a bug repro or design review. Calls the hosted Tellscreen MCP server (free tier, no account; paid Pro). **[beta]**
 - [youtube-skills](https://github.com/ZeroPointRepo/youtube-skills) by [therohitdas](https://github.com/therohitdas) — Transcripts, search, channels, playlists. Cross-agent: Hermes, Claude, OpenClaw and other agent runtimes. Powered by [TranscriptAPI](https://transcriptapi.com). **[production]**
 
 ### 🔍 Search & Research
