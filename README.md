@@ -543,6 +543,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 
 ### 📈 Marketing & Growth
 
+- [content-translation](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/1b58d4f1cd9795460d896c2e57666dd4bbf2a5e8/skills/content-translation) by [Akii Technologies](https://github.com/akii-technologies-ltd) - Adapts existing content for target locales, with hreflang guidance and locale-specific keyword suggestions. **[beta]**
 - [hermes-startup](https://github.com/33hodl/hermes-startup) by [33hodl](https://github.com/33hodl) — Walks a personal profile into a ranked idea shortlist and a tool plan for a first paying customer. No income claims. **[beta]**
 - [notfair-plugin](https://github.com/nowork-studio/notfair-plugin) by [NoWork Studio](https://github.com/nowork-studio) — 40+ host-agnostic skills for SEO, GEO, Google Ads and Meta Ads, with approval-gated MCP actions on connected accounts. **[beta]**
 
