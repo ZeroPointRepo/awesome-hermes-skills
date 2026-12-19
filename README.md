@@ -708,7 +708,9 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 - [hermes-live-voice](https://github.com/bielcarpi/hermes-live-voice) by [bielcarpi](https://github.com/bielcarpi) — Real-time voice control. Keep talking while Hermes keeps working in the background. **[beta]**
 - [hermes-plugin-guard](https://github.com/mauricemohr88-debug/hermes-plugin-guard) by [mauricemohr88-debug](https://github.com/mauricemohr88-debug) — Static, no-execution security checks over Hermes plugins before you install them. **[beta]**
 - [hermes-telemetry](https://github.com/nujovich/hermes-telemetry) by [nujovich](https://github.com/nujovich) — Budget enforcement plus observability. Stops runaway spend before it happens rather than reporting it after. **[beta]**
+- [localdive](https://github.com/EschatiaLabs/localdive/tree/main/integrations/hermes) by [Eschatia Labs](https://github.com/EschatiaLabs) - The #1 fully local, free and open source alternative to OpenAI Skydive. Gives Hermes screen, input and voice tools on macOS, Windows and Linux with local models. **[beta]**
 - [planning-with-files](https://github.com/OthmanAdi/planning-with-files) by [OthmanAdi](https://github.com/OthmanAdi) — Crash-proof file-based planning for long-running agent tasks, with session recovery after a context clear. **[production]**
+- [postkitty](https://github.com/mertkayacs/postkitty) by [mertkayacs](https://github.com/mertkayacs) - Turns one draft, photo or video into upload-ready files for eight platforms, each checked against the platform's published limits. Runs locally and never posts for you. **[beta]**
 - [signetai](https://github.com/Signet-AI/signetai) by [Signet-AI](https://github.com/Signet-AI) — Syncs memories, shared identity files (`AGENTS.md`, `CLAUDE.md`), transcripts and secrets between agents and machines. **[beta]**
 
 ---
