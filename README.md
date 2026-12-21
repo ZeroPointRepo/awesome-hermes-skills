@@ -543,6 +543,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 
 ### 📈 Marketing & Growth
 
+- [backlinkgpt-skills](https://github.com/fmd-labs/backlinkgpt-skills) by [FMD Labs](https://github.com/fmd-labs) — Ten skills that run link building end to end: find and judge link targets, write pitches, handle replies, deals and swaps, and re-check won links. Uses the BacklinkGPT MCP server for SEO data, contacts, sending and memory. **[beta]**
 - [hermes-startup](https://github.com/33hodl/hermes-startup) by [33hodl](https://github.com/33hodl) — Walks a personal profile into a ranked idea shortlist and a tool plan for a first paying customer. No income claims. **[beta]**
 - [notfair-plugin](https://github.com/nowork-studio/notfair-plugin) by [NoWork Studio](https://github.com/nowork-studio) — 40+ host-agnostic skills for SEO, GEO, Google Ads and Meta Ads, with approval-gated MCP actions on connected accounts. **[beta]**
 
