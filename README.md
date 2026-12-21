@@ -824,6 +824,7 @@ Runtime variables `${PLUGIN_ROOT}` and `${PLUGIN_DATA}` resolve at load time. Pa
 - **[Release Notes](https://github.com/NousResearch/hermes-agent/releases)** — Official changelog with feature highlights and migration notes.
 - [hermes-ai-team](https://github.com/smfworks/hermes-ai-team) by [smfworks](https://github.com/smfworks) — Phase-by-phase guide to building a team of Hermes agents: SOUL, memory, vault, nightly research, kanban and a chief of staff. Written to be read by the agent, not just about it. 55★. **[production]**
 - [hermes-agent-docs](https://github.com/mudrii/hermes-agent-docs) by [mudrii](https://github.com/mudrii) — Comprehensive community documentation. Useful supplement for deployment patterns. **[beta]**
+- [hermes-production-playbook](https://github.com/CorpusIQ/hermes-production-playbook) by [CorpusIQ](https://github.com/CorpusIQ) — How to run Hermes Agent unattended in production: an 8-part playbook, a copy-in kit of 6 skills and 3 scripts, and a catalog of 2,096 skill pages and 1,566 MCP servers. **[beta]**
 - [hermes-wsl-ubuntu](https://github.com/metantonio/hermes-wsl-ubuntu) by [metantonio](https://github.com/metantonio) — End-to-end WSL2 + llama.cpp + Qwen3.5 setup with CUDA/Metal acceleration for running Hermes on Windows. **[production]**
 - **[Discord](https://discord.gg/NousResearch)** — Bug reports, feature requests, general discussion.
 
