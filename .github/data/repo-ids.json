@@ -505,6 +505,10 @@
       "id": 1339287988,
       "full_name": "scavio-ai/scavio-hermes-skill"
     },
+    "scope-recall/scope-recall-hermes": {
+      "id": 1239699520,
+      "full_name": "scope-recall/scope-recall-hermes"
+    },
     "screenpipe/screenpipe": {
       "id": 817326197,
       "full_name": "screenpipe/screenpipe"
