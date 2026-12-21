@@ -637,6 +637,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 - [lora-concept-removal-tagging](https://github.com/kwanmxiii-bit/Loras-training-tap-skill) by [kwanmxiii-bit](https://github.com/kwanmxiii-bit) — Tags LoRA training images and drops target concepts so the weights absorb them instead. Caption-dropout based. **[beta]**
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) by [Orkas-AI](https://github.com/Orkas-AI) — Local-first TypeScript CLI and MCP toolkit with 14 skills for agent-authored video composition, editing, generation, and plan-based assembly. **[beta]**
 - [runapi-cli](https://github.com/runapi-ai/cli-skill) by [RunAPI](https://github.com/runapi-ai) — Runs image, video, music and model API jobs from any CLI-capable agent. **[beta]**
+- [seedream-image](https://github.com/AceDataCloud/Skills/tree/main/skills/seedream-image) by [Ace Data Cloud](https://github.com/AceDataCloud) — Extract ordered transparent PNG layers from a reference image through the metered Seedream API. **[beta]**
 - [typeui-hermes](https://github.com/bergside/typeui) by [Bergside](https://github.com/bergside) — Design skills that give Hermes a consistent component vocabulary when generating UI; setup in the [Hermes guide](https://www.typeui.sh/docs/guides/hermes). **[production]**
 
 ### 🔧 DevOps & Deployment
