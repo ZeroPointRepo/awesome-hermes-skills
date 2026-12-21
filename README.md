@@ -541,6 +541,8 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 - [Not Human Search](https://github.com/unitedideas/nothumansearch-mcp) by [unitedideas](https://github.com/unitedideas) — MCP server for discovering other MCP servers. Indexes 8,600+ agent-friendly sites with agentic scoring. Lets Hermes find new tools on its own. **[production]**
 - [Scavio](https://github.com/scavio-ai/scavio-hermes-skill) by [scavio-ai](https://github.com/scavio-ai) — Structured web data from 31 platforms through one hosted MCP server: search, retail, social, property and SEC filings, plus five research workflow skills. Credit-metered, with 50 free credits on signup. **[beta]**
 
+- [storm-fusion-research](https://github.com/bmtrnavsky/storm-fusion-research-pipeline) by [bmtrnavsky](https://github.com/bmtrnavsky) — Human-gated multi-model research panel: source-grounded seats, a judge, and quote-level citation verification that stops a failing report before you see it. **[beta]**
+
 ### 📈 Marketing & Growth
 
 - [hermes-startup](https://github.com/33hodl/hermes-startup) by [33hodl](https://github.com/33hodl) — Walks a personal profile into a ranked idea shortlist and a tool plan for a first paying customer. No income claims. **[beta]**
