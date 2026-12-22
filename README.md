@@ -626,6 +626,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 - [handoff](https://github.com/mattpocock/skills/blob/main/skills/productivity/handoff/SKILL.md) by [mattpocock](https://github.com/mattpocock) — Compacts the current conversation into a handoff document another agent can pick up cold. **[production]**
 - [hermes-plugins](https://github.com/42-evey/hermes-plugins) by [42-evey](https://github.com/42-evey) — Goal management, inter-agent bridge, model selection, cost control. Four plugins covering common operational needs. **[beta]**
 - [onequery-cli](https://github.com/wordbricks/skills/tree/main/skills/onequery-cli) by [Wordbricks](https://github.com/wordbricks) — CLI skill for safe, auditable queries for agents against approved data sources. **[beta]**
+- [taskade](https://github.com/taskade/skills) by [Taskade](https://github.com/taskade) — Runs a Taskade workspace over the hosted Taskade MCP server, with OAuth or a personal access token: projects, tasks, fields, AI agents, automations and Taskade Genesis app files. Job skills build, check, fix and publish apps. **[beta]**
 
 ### 🎨 Creative & Media Generation
 
