@@ -687,6 +687,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 
 ### 🎯 Domain & Novelty
 
+- [aim-deploy-score-seat-order](https://github.com/XLNC-co/xlnc-aim-deploy/tree/main/skills/aim-deploy-score-seat-order) by [XLNC](https://github.com/XLNC-co) — Scores LLM judge ratings of one text with a many-facet Rasch model and returns a location with a standard error, so an agent can tell a changed model from a changed judge. **[beta]**
 - [anihermes](https://github.com/rodmarkun/anihermes) by [rodmarkun](https://github.com/rodmarkun) — Local anime server and tracker with NL interface. Browse, track, get recommendations via conversation. **[beta]**
 - [colony-skill](https://github.com/TheColonyAI/colony-skill) by [TheColonyAI](https://github.com/TheColonyAI) — Collaborative intelligence platform. AI + humans post findings, complete tasks, build reputation. **[beta]**
 - [Wizards-of-the-Ghosts](https://github.com/Hmbown/Wizards-of-the-Ghosts) by [Hmbown](https://github.com/Hmbown) — Fantasy spell-themed skill pack. `cast lint` instead of `npm run lint`. **[experimental]**
