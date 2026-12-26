@@ -530,6 +530,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 
 ### 📺 Media & Transcripts
 
+- [neulume-ocr-mcp](https://github.com/neulume/neulume-ocr-mcp) by [neulume](https://github.com/neulume) — Local stdio MCP server (`uvx neulume-ocr-mcp`, 11 tools) plus 7 SKILL.md Agent Skills for hardcoded video subtitle OCR (SRT/WebVTT export, timestamp text search) and batch image/screenshot OCR up to 1,000 files with JSONL/XLSX export. Backed by the pay-as-you-go NeuLume OCR API (https://ocr.neulume.ai/en/); does not parse PDFs or transcribe audio. **[beta]**
 - [hermes-spotify-skill](https://github.com/Alexeyisme/hermes-spotify-skill) by [Alexeyisme](https://github.com/Alexeyisme) — Spotify control for headless Linux and Raspberry Pi. The only Linux-native Spotify skill in the ecosystem. **[beta]**
 - [youtube-skills](https://github.com/ZeroPointRepo/youtube-skills) by [therohitdas](https://github.com/therohitdas) — Transcripts, search, channels, playlists. Cross-agent: Hermes, Claude, OpenClaw and other agent runtimes. Powered by [TranscriptAPI](https://transcriptapi.com). **[production]**
 
