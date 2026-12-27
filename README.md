@@ -548,6 +548,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 
 ### 💻 Dev & Skill Authoring
 
+'- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local hygiene CLI and MCP server for coding agents: secret scanning, forbidden-pattern gates, lint/test checks, and destructive-command interception.'
 #### 🔥 mattpocock/skills — Engineering bundle
 > Install all at once: `npx skills@latest add mattpocock/skills` — pick which skills you want at install time.
 
