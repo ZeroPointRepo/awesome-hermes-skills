@@ -663,6 +663,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 
 ### 🤖 Multi-Agent & Swarms
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat/tree/main/mcp-plugin) by [swswordholy-tech](https://github.com/swswordholy-tech) — Shared MCP rooms and Hermes Relay Connector linking Hermes profiles with Claude Code, Codex, and Gemini CLI via structured proposals and DAG OKRs. **[production]**
 - [hermes-conductor](https://github.com/forcewake/hermes-conductor) by [forcewake](https://github.com/forcewake) — Kanban-orchestrated multi-harness coding swarm: controller/worker/reviewer skills with evidence-only task completion. **[beta]**
 - [hermes-council](https://github.com/Ridwannurudeen/hermes-council) by [Ridwannurudeen](https://github.com/Ridwannurudeen) — Adversarial multi-perspective council MCP. Multiple AI viewpoints debate before commit. **[experimental]**
 - [NemoHermes](https://github.com/Hmbown/NemoHermes) by [Hmbown](https://github.com/Hmbown) — NVIDIA capability registry and Spark-aware routing. Routes compute-heavy tasks to GPU infrastructure. **[experimental]**
