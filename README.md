@@ -647,6 +647,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 - [nika](https://github.com/nika-open/nika) by [supernovae-st](https://github.com/supernovae-st) — Deterministic workflow runner Hermes can delegate to. Repeatable jobs become reviewable `.nika.yaml` files with plan, cost and permit checks up front and a hash-chained trace after. **[beta]**
 - [nix-hermes-agent](https://github.com/0xrsydn/nix-hermes-agent) by [0xrsydn](https://github.com/0xrsydn) — Nix package and NixOS module. Fully reproducible deployments via Nix flakes. **[beta]**
 - [openclaw-to-hermes](https://github.com/0xNyk/openclaw-to-hermes) by [0xNyk](https://github.com/0xNyk) — Community migration tool from OpenClaw to Hermes. **[beta]**
+- [uno-skill](https://github.com/bladerz01/uno-skill) by [bladerz01](https://github.com/bladerz01) — Four modular Agent Skills for Uno: 1-curl keyless Firecracker sandboxes (no account or card), persistent Linux VMs with Remote MCP, free static/Spark deploys, and live sandbox bill comparisons. **[production]**
 
 ### 💰 Finance, Payments & Crypto
 
