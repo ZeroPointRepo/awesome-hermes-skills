@@ -603,6 +603,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 
 ### 🌐 Browser & Web
 
+- [fieldgrid-web-data](https://github.com/fieldgridapi/fieldgrid-mcp/tree/main/skills/fieldgrid-web-data) by [FieldGrid](https://github.com/fieldgridapi) — Key-free remote MCP and Agent Skills for live public web data: Apple App Store & Google Play reviews, Shopify stores & apps, Chrome Web Store extensions, Greenhouse/Lever/Ashby jobs, YC companies, Bluesky, and Hacker News. **[production]**
 - [hermes-cloudflare](https://github.com/raulvidis/hermes-cloudflare) by [raulvidis](https://github.com/raulvidis) — Cloudflare browser rendering plugin. Headless browsing through Cloudflare's infrastructure. **[experimental]**
 - [hermes-plugin-chrome-profiles](https://github.com/anpicasso/hermes-plugin-chrome-profiles) by [anpicasso](https://github.com/anpicasso) — Switch browser tools between Chrome profiles via CDP. Multi-account testing. **[experimental]**
 - [vessel-browser](https://github.com/unmodeled-tyler/vessel-browser) by [unmodeled-tyler](https://github.com/unmodeled-tyler) — AI-native Linux browser with MCP control and autonomous browsing. Built for agent use, not a headless wrapper. **[experimental]**
