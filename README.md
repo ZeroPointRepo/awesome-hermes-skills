@@ -600,6 +600,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 - [super-hermes](https://github.com/Cranot/super-hermes) by [Cranot](https://github.com/Cranot) — Teaches Hermes to write its own analytical prompts. Meta-reasoning before execution. **[experimental]**
 - [windows-terminal-hygiene](https://github.com/vollegrewar/windows-terminal-hygiene) by [vollegrewar](https://github.com/vollegrewar) — Pre-flight checklist that keeps agent terminal commands from hanging on Windows: timeouts, non-interactive flags, pty, encoding, and a 3-minute recovery flow. **[beta]**
 - [wondelai/skills](https://github.com/wondelai/skills) by [wondelai](https://github.com/wondelai) — Cross-platform agent skills for Claude Code and agentskills.io platforms. 2.1k★. **[production]**
+- **[MoonlightClarity/blackice-skills](https://github.com/MoonlightClarity/blackice-skills)** — 156 portable reasoning, verification, root-cause debugging, research, and first-principles (`fp-*`) `SKILL.md` skills exported from [BLACKICE](https://github.com/MoonlightClarity/BLACKICE) (`v3.0.28`, Apache-2.0) with full version provenance (`PROVENANCE.json`).
 
 ### 🌐 Browser & Web
 
