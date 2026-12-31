@@ -710,6 +710,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 - [hermes-telemetry](https://github.com/nujovich/hermes-telemetry) by [nujovich](https://github.com/nujovich) — Budget enforcement plus observability. Stops runaway spend before it happens rather than reporting it after. **[beta]**
 - [planning-with-files](https://github.com/OthmanAdi/planning-with-files) by [OthmanAdi](https://github.com/OthmanAdi) — Crash-proof file-based planning for long-running agent tasks, with session recovery after a context clear. **[production]**
 - [signetai](https://github.com/Signet-AI/signetai) by [Signet-AI](https://github.com/Signet-AI) — Syncs memories, shared identity files (`AGENTS.md`, `CLAUDE.md`), transcripts and secrets between agents and machines. **[beta]**
+- [suprsonic-video](https://github.com/founden-bot/suprsonic-video-mcp/tree/main/hermes-plugin) by [Suprsonic](https://suprsonic.ai/integrations/hermes-agent) - Official catalog plugin (`NousResearch/hermes-agent#176939`): inspect YouTube/TikTok/Instagram/X/Facebook channels and captions, quote exact credit costs upfront, watch frames, transcribe, or download files and repeat-safe collections from a VPS without yt-dlp blocks. 25 free credits on signup. **[production]**
 
 ---
 
