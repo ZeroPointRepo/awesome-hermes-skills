@@ -659,7 +659,9 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 - [internet-court-skill](https://github.com/internet-court/internet-court-skill) by [Internet Court Consortium](https://github.com/internet-court) — Trust layer for agent-to-agent commerce: mandates, payments, escrow, dispute resolution. **[beta]**
 - [mercury](https://github.com/hxsteric/mercury) by [hxsteric](https://github.com/hxsteric) — Multi-chain blockchain cash flow analyzer with WebGL dashboard. On-chain forensics. **[beta]**
 - [ripley-xmr-gateway](https://github.com/KYC-rip/ripley-xmr-gateway) by [KYC-rip](https://github.com/KYC-rip) — Monero (XMR) blockchain gateway. Private cryptocurrency transactions from agent workflows. **[experimental]**
+- [swaprail-token-prices](https://github.com/idioma/swaprail/tree/main/skills/swaprail-token-prices) by [idioma](https://github.com/idioma) — Retrieves token prices, 24-hour changes, and liquidity across EVM chains; pay-per-call with x402 USDC. **[beta]**
 - [true402-token-safety](https://github.com/true402/hermes-skills) by [true402](https://github.com/true402) — Pre-trade rug/honeypot check for Base tokens. Runs a real on-chain buy/sell simulation to prove a token can be sold, plus liquidity and contract structure. Free daily checks, no API key; pays per call over x402 after. **[beta]**
+- [txguard-preflight](https://github.com/idioma/txguard/tree/main/skills/txguard-preflight) by [idioma](https://github.com/idioma) — Simulates unsigned transactions before an agent signs and returns ALLOW, WARN, or BLOCK; optional full reports are paid via x402. **[beta]**
 
 ### 🤖 Multi-Agent & Swarms
 
