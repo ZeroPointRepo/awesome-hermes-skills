@@ -684,6 +684,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 - [incognito-mode](https://github.com/Wanmit-Manhok-Press/hermes-skills) by [幻灭文学出版社](https://github.com/GenmetsuWenxuePress) — Defense-in-depth incognito mode: PID-locked sandbox, shell history suppression, 10-step reverse audit with Python secure wipe, subagent inheritance protocol. **[beta]**
 - [resemble-ai/detect-skill](https://github.com/resemble-ai/detect-skill) by [Resemble AI](https://github.com/resemble-ai) — Deepfake detection: AI-generated audio/image/video/text, source tracing, watermarking, speaker ID. **[beta]**
 - [Verified Memory Vault](https://github.com/secondbrainstarter/verified-memory-vault) by [secondbrainstarter](https://github.com/secondbrainstarter) — Plain-Markdown Obsidian vault that gives AI coding agents persistent memory, with a health checker (protocol violations, dead links, bloat) and a git pre-commit hook that refuses commits mass-deleting memory files. **[beta]**
+- [Vouch](https://github.com/konstantinbozukov/x402-edge-skills/tree/main/skills/vouch?ref=awesome-hermes-skills) by [konstantinbozukov](https://github.com/konstantinbozukov) — Screens npm and PyPI packages before install for missing names, likely typosquats, very new releases and known OSV advisories; $0.005 per check over x402, or by card through a prepaid pack. **[beta]**
 
 ### 🎯 Domain & Novelty
 
