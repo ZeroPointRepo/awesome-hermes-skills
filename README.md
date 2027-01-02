@@ -544,6 +544,7 @@ Deepfake detection for agents that ingest user-submitted media. Detects AI-gener
 ### 📈 Marketing & Growth
 
 - [hermes-startup](https://github.com/33hodl/hermes-startup) by [33hodl](https://github.com/33hodl) — Walks a personal profile into a ranked idea shortlist and a tool plan for a first paying customer. No income claims. **[beta]**
+- [innofound-geo](https://github.com/innofound-geo/innofound-geo-mcp) by [InnoFound GEO](https://github.com/innofound-geo) — White-box GEO and AI crawler audit skill, portable Agent Plugin v1 (`plugin.json` + zero-auth Streamable HTTP `mcp.json` for 8 AI bots, `/llms.txt` v2 and SHA-256 evidence checks), and zero-dependency Python CLI across 21 Global and China AI engines. **[production]**
 - [notfair-plugin](https://github.com/nowork-studio/notfair-plugin) by [NoWork Studio](https://github.com/nowork-studio) — 40+ host-agnostic skills for SEO, GEO, Google Ads and Meta Ads, with approval-gated MCP actions on connected accounts. **[beta]**
 
 ### 💻 Dev & Skill Authoring
